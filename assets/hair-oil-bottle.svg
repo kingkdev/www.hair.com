@@ -1,0 +1,28 @@
+<svg width="420" height="620" viewBox="0 0 420 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="620" rx="48" fill="url(#bg)"/>
+  <circle cx="318" cy="114" r="92" fill="#EAF2E8"/>
+  <circle cx="96" cy="502" r="120" fill="#F2E7D4"/>
+  <rect x="157" y="66" width="106" height="74" rx="18" fill="#2D3A31"/>
+  <rect x="177" y="26" width="66" height="54" rx="18" fill="#111917"/>
+  <rect x="115" y="126" width="190" height="356" rx="64" fill="url(#bottle)"/>
+  <rect x="130" y="154" width="160" height="228" rx="26" fill="#FFFDF9"/>
+  <rect x="142" y="166" width="136" height="204" rx="20" fill="#F8F3E9"/>
+  <path d="M210 238C194.667 256.667 187 272.333 187 285C187 297.667 197.297 308 210 308C222.703 308 233 297.667 233 285C233 272.333 225.333 256.667 210 238Z" fill="#3F7F4D"/>
+  <path d="M194 212H226" stroke="#3F7F4D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M160 406C182.206 394.572 203.535 389 224 389C244.465 389 265.794 394.572 288 406" stroke="#3F7F4D" stroke-width="8" stroke-linecap="round"/>
+  <text x="210" y="204" text-anchor="middle" fill="#2F633A" font-family="Arial, sans-serif" font-size="22" font-weight="700">ROOTED</text>
+  <text x="210" y="229" text-anchor="middle" fill="#2F633A" font-family="Arial, sans-serif" font-size="22" font-weight="700">GLOW</text>
+  <text x="210" y="340" text-anchor="middle" fill="#5C685F" font-family="Arial, sans-serif" font-size="20" font-weight="600">Natural Hair Oil</text>
+  <text x="210" y="438" text-anchor="middle" fill="#5C685F" font-family="Arial, sans-serif" font-size="18">Nourish. Soften. Support.</text>
+  <rect x="115" y="126" width="190" height="356" rx="64" stroke="#D8E2D7" stroke-width="6"/>
+  <defs>
+    <linearGradient id="bg" x1="210" y1="0" x2="210" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFAF6"/>
+      <stop offset="1" stop-color="#F6F1E7"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="210" y1="126" x2="210" y2="482" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CC99A"/>
+      <stop offset="1" stop-color="#6FA56F"/>
+    </linearGradient>
+  </defs>
+</svg>

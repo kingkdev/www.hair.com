@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Complete your Rooted Glow hair oil order with a simple checkout experience."
+  >
+  <title>Checkout | Rooted Glow Hair Oil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Checkout">
+        <a class="brand" href="index.html#home" aria-label="Rooted Glow home">
+          <span class="brand-mark">RG</span>
+          <span class="brand-text">
+            <strong>Rooted Glow</strong>
+            <span>Everyday hair oil care</span>
+          </span>
+        </a>
+
+        <div class="nav-right">
+          <a class="checkout-link" href="index.html#shop">Continue Shopping</a>
+          <a
+            class="header-cart"
+            href="index.html?cart=open"
+            aria-label="View cart"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 4h2.2l1.6 8.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.7L20 7H7.1"></path>
+              <circle cx="10" cy="18" r="1.6"></circle>
+              <circle cx="17" cy="18" r="1.6"></circle>
+            </svg>
+            <span>Cart</span>
+            <span class="cart-count-badge" data-cart-count>0</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="checkout-page">
+    <section class="checkout-shell section">
+      <div class="container">
+        <div class="checkout-intro" data-checkout-intro>
+          <p class="eyebrow">Checkout</p>
+          <h1>Simple checkout, no extra steps.</h1>
+          <p>Enter your details below to place your order and we’ll take it from there.</p>
+        </div>
+
+        <div class="checkout-layout" data-checkout-layout>
+          <form class="checkout-form" data-checkout-form>
+            <section class="checkout-section">
+              <p class="eyebrow">Section 1</p>
+              <h2>Contact info</h2>
+              <div class="field-full">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+              </div>
+            </section>
+
+            <section class="checkout-section">
+              <p class="eyebrow">Section 2</p>
+              <h2>Shipping info</h2>
+              <div class="field-full">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Jordan Lee" required autocomplete="name">
+              </div>
+              <div class="field-full">
+                <label for="address">Address</label>
+                <input id="address" name="address" type="text" placeholder="123 Main Street" required autocomplete="street-address">
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="city">City</label>
+                  <input id="city" name="city" type="text" placeholder="Brooklyn" required autocomplete="address-level2">
+                </div>
+                <div class="field">
+                  <label for="state">State</label>
+                  <input id="state" name="state" type="text" placeholder="NY" required autocomplete="address-level1">
+                </div>
+                <div class="field">
+                  <label for="zip">ZIP code</label>
+                  <input id="zip" name="zip" type="text" inputmode="numeric" placeholder="11201" required autocomplete="postal-code">
+                </div>
+              </div>
+            </section>
+
+            <section class="checkout-section">
+              <p class="eyebrow">Section 3</p>
+              <h2>Payment</h2>
+              <div class="field-full">
+                <label for="cardNumber">Card number</label>
+                <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" placeholder="1234 1234 1234 1234" required>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="expiration">Expiration</label>
+                  <input id="expiration" name="expiration" type="text" placeholder="MM/YY" required>
+                </div>
+                <div class="field">
+                  <label for="cvv">CVV</label>
+                  <input id="cvv" name="cvv" type="text" inputmode="numeric" placeholder="123" required>
+                </div>
+              </div>
+            </section>
+
+            <button class="button button-primary checkout-submit" type="submit">Place Order</button>
+          </form>
+
+          <aside class="checkout-summary" aria-labelledby="order-summary-title">
+            <p class="eyebrow">Section 4</p>
+            <h2 id="order-summary-title">Order summary</h2>
+            <div class="summary-items" data-summary-items></div>
+            <div class="summary-meta">
+              <span>Subtotal</span>
+              <strong data-summary-subtotal>$0.00</strong>
+            </div>
+            <div class="summary-meta">
+              <span>Shipping</span>
+              <span>Calculated at checkout</span>
+            </div>
+            <div class="summary-meta summary-total">
+              <strong>Total</strong>
+              <strong data-summary-total>$0.00</strong>
+            </div>
+          </aside>
+        </div>
+
+        <div class="checkout-empty" data-empty-state hidden>
+          <p class="eyebrow">Your cart</p>
+          <h2>Your cart is empty.</h2>
+          <p>Add Rooted Glow Hair Oil to your cart first, then come back here to check out.</p>
+          <a class="button button-primary" href="index.html#shop">Go to Product</a>
+        </div>
+
+        <div class="confirmation-panel" data-confirmation hidden>
+          <p class="eyebrow">Order confirmed</p>
+          <h2>Your order has been placed.</h2>
+          <p>Thanks for shopping with Rooted Glow. A confirmation email is on the way.</p>
+
+          <div class="confirmation-meta">
+            <p><strong data-confirmation-order-id></strong></p>
+            <p data-confirmation-email></p>
+          </div>
+
+          <div class="confirmation-summary" data-confirmation-summary></div>
+
+          <a class="button button-primary" href="index.html#home">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="cart-store.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>
